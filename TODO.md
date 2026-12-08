@@ -131,3 +131,4 @@
 - `getConfig()` failing in `connected`: tried again after 5, 15, 30 s, then
   every minute, without end, with its status.
 - Docker and `gi install` are run by `gi ci` on this VM.
+- 2026-12-08 — Logo: permitted; header logo of https://www.link-tap.com (modules/core/img/brand/LinkTap_log2.png, from the site's header template); terms (modules/core/views/terms-of-service.client.view.html) have only a general content/trademark clause; holder read in the site footer: LinkTap Pty Ltd.

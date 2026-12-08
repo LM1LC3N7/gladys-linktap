@@ -32,3 +32,5 @@ Rules for contributors and coding assistants: [CLAUDE.md](CLAUDE.md).
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+LinkTap and its logo are trademarks of LinkTap Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by LinkTap Pty Ltd.

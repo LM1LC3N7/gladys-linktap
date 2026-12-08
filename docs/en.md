@@ -171,3 +171,5 @@ by the gateway, the starts and stops being watched and the time of the last
 read. No secret: the local API has none. When it exists but cannot be read,
 Gladys writes nothing to it any more (it is never overwritten), refuses the
 starts and keeps reading and stopping.
+
+LinkTap and its logo are trademarks of LinkTap Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by LinkTap Pty Ltd.

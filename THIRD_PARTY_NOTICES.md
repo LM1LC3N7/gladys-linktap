@@ -47,3 +47,5 @@ SOFTWARE.
   (<https://github.com/openhab/openhab-addons>, `bundles/org.openhab.binding.linktap`,
   EPL-2.0), which documents the LinkTap protocol. Nothing of its code is
   copied or translated.
+
+LinkTap and its logo are trademarks of LinkTap Pty Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by LinkTap Pty Ltd.

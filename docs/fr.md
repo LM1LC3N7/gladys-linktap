@@ -184,3 +184,5 @@ demandée par la passerelle, les démarrages et arrêts en cours de surveillance
 et l'heure de la dernière lecture. Aucun secret : l'API locale n'en a pas.
 S'il existe mais est illisible, Gladys n'y écrit plus rien (il n'est jamais
 écrasé), refuse les démarrages et continue à lire et arrêter.
+
+LinkTap et son logo sont des marques de LinkTap Pty Ltd. Cette intégration est non officielle, sans lien avec LinkTap Pty Ltd ni approuvée par LinkTap Pty Ltd.
